@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quiz interativo de Python Básico - Mercadinho Bom Preço">
+    <title>Mercadinho Bom Preço | Quiz Python</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">
+        <div class="logo-icon">🏪</div>
+        <div>
+            <h2>Mercadinho Bom Preço</h2>
+            <span>TECNOLOGIA E APRENDIZADO</span>
+        </div>
+    </div>
+
+    <span class="header-tag">DESAFIO PYTHON</span>
+</header>
+
+<main class="container">
+
+    <section id="home">
+        <div class="hero">
+            <span class="hero-label">💻 AVALIAÇÃO DE CONHECIMENTOS</span>
+            <h1>Desafio Python Básico</h1>
+            <p>
+                Teste seus conhecimentos em programação!
+                Ajude Seu Carlos a modernizar o Mercadinho Bom Preço
+                resolvendo 20 desafios de Python.
+            </p>
+        </div>
+
+        <div class="stats">
+            <div class="stat">
+                <strong>20</strong>
+                <span>Questões</span>
+            </div>
+            <div class="stat">
+                <strong>100%</strong>
+                <span>Interativo</span>
+            </div>
+            <div class="stat">
+                <strong>Python</strong>
+                <span>Nível básico</span>
+            </div>
+        </div>
+
+        <div class="panel">
+            <h2>📋 Sobre a avaliação</h2>
+
+            <p>
+                Você é estagiário de TI do Mercadinho Bom Preço.
+                Sua missão é analisar os códigos e descobrir
+                o que será exibido na tela.
+            </p>
+
+            <div class="info">
+                💡 Responda às 20 questões e descubra sua nota.
+                Ao finalizar, você receberá o resultado e
+                as explicações de todas as respostas.
+            </div>
+
+            <div class="start-area">
+                <input
+                    type="text"
+                    id="student"
+                    placeholder="Digite seu nome"
+                >
+
+                <button class="btn" id="startBtn">
+                    Começar avaliação →
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="quiz" hidden>
+
+        <div class="progress-area">
+            <div class="progress-top">
+                <span id="progressText">Questão 1 de 20</span>
+                <span id="progressPercent">0%</span>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </div>
+
+        <div class="question-card">
+
+            <div class="question-number" id="qNumber"></div>
+
+            <h2 id="qTitle"></h2>
+
+            <p class="description">
+                Analise o código abaixo e escolha a alternativa correta.
+            </p>
+
+            <pre id="qCode"></pre>
+
+            <div class="options" id="options"></div>
+
+            <div class="navigation">
+                <button class="btn btn-secondary" id="previousBtn">
+                    ← Anterior
+                </button>
+
+                <button class="btn" id="nextBtn">
+                    Próxima →
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="result" hidden>
+
+        <div class="hero">
+            <span class="hero-label">🏆 AVALIAÇÃO FINALIZADA</span>
+            <h1>Parabéns por concluir!</h1>
+            <p id="resultMessage"></p>
+        </div>
+
+        <div class="panel result-panel">
+
+            <div class="result-icon" id="resultEmoji">🎉</div>
+
+            <h2 id="studentResult"></h2>
+
+            <div class="score-circle">
+                <strong id="score">0</strong>
+                <span>de 20 pontos</span>
+            </div>
+
+            <h2 id="classification"></h2>
+
+            <p id="percentage"></p>
+
+            <div class="result-grid">
+                <div class="result-box">
+                    <strong id="hits">0</strong>
+                    <span>Acertos</span>
+                </div>
+
+                <div class="result-box">
+                    <strong id="errors">0</strong>
+                    <span>Erros</span>
+                </div>
+
+                <div class="result-box">
+                    <strong>20</strong>
+                    <span>Total</span>
+                </div>
+            </div>
+
+            <button class="btn" id="restartBtn">
+                🔄 Refazer avaliação
+            </button>
+        </div>
+
+        <div class="panel review">
+            <h2>📚 Gabarito comentado</h2>
+            <p>Confira suas respostas e aprenda com cada questão.</p>
+            <div id="reviewList"></div>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <strong>MERCADINHO BOM PREÇO © 2026</strong>
+    <p>Projeto educacional • Introdução à programação Python</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
